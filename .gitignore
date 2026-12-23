@@ -1,0 +1,40 @@
+# GitHub 主仓：https://github.com/shendu695-dotcom/workpulse
+
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Test & coverage
+coverage/
+playwright-report/
+test-results/
+
+# Local database dumps
+*.dump
+*.sql.gz
